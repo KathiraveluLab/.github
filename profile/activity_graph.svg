@@ -399,6 +399,6 @@
 <rect class="bar" x="1264" y="181" width="3" height="19" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-13: 63 commits</title></rect>
 <rect class="bar" x="1268" y="168" width="3" height="32" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-20: 107 commits</title></rect>
 <rect class="bar" x="1272" y="144" width="3" height="56" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-27: 187 commits</title></rect>
-<rect class="bar" x="1276" y="194" width="3" height="6" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-04: 23 commits</title></rect>
+<rect class="bar" x="1276" y="185" width="3" height="15" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-04: 50 commits</title></rect>
 <text x="1276" y="220" class="month-label" transform="rotate(45, 1276, 220)">Dec</text>
 </svg>
