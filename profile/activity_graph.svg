@@ -391,16 +391,16 @@
 <rect class="bar" x="1240" y="178" width="3" height="22" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-02: 73 commits</title></rect>
 <text x="1240" y="220" class="month-label" transform="rotate(45, 1240, 220)">Oct</text>
 <rect class="bar" x="1244" y="186" width="3" height="14" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-09: 48 commits</title></rect>
-<rect class="bar" x="1248" y="117" width="3" height="83" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-16: 268 commits</title></rect>
-<rect class="bar" x="1252" y="181" width="3" height="19" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-23: 64 commits</title></rect>
+<rect class="bar" x="1248" y="114" width="3" height="86" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-16: 280 commits</title></rect>
+<rect class="bar" x="1252" y="178" width="3" height="22" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-23: 71 commits</title></rect>
 <rect class="bar" x="1256" y="180" width="3" height="20" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-10-30: 67 commits</title></rect>
 <rect class="bar" x="1260" y="177" width="3" height="23" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-06: 75 commits</title></rect>
 <text x="1260" y="220" class="month-label" transform="rotate(45, 1260, 220)">Nov</text>
 <rect class="bar" x="1264" y="181" width="3" height="19" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-13: 63 commits</title></rect>
-<rect class="bar" x="1268" y="167" width="3" height="33" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-20: 107 commits</title></rect>
-<rect class="bar" x="1272" y="136" width="3" height="64" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-27: 207 commits</title></rect>
-<rect class="bar" x="1276" y="178" width="3" height="22" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-04: 72 commits</title></rect>
+<rect class="bar" x="1268" y="165" width="3" height="35" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-20: 115 commits</title></rect>
+<rect class="bar" x="1272" y="133" width="3" height="67" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-11-27: 217 commits</title></rect>
+<rect class="bar" x="1276" y="177" width="3" height="23" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-04: 75 commits</title></rect>
 <text x="1276" y="220" class="month-label" transform="rotate(45, 1276, 220)">Dec</text>
-<rect class="bar" x="1280" y="122" width="3" height="78" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-11: 253 commits</title></rect>
-<rect class="bar" x="1284" y="198" width="3" height="2" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-18: 7 commits</title></rect>
+<rect class="bar" x="1280" y="122" width="3" height="78" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-11: 254 commits</title></rect>
+<rect class="bar" x="1284" y="183" width="3" height="17" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-18: 58 commits</title></rect>
 </svg>
