@@ -7,16 +7,16 @@ We build open-source research frameworks in distributed systems, healthcare info
 ## 🔬 Projects
 
 <!-- REPO-LIST:START -->
-> Last updated: 2026-12-26 17:44 UTC · 58 active public repositories
+> Last updated: 2026-12-27 05:59 UTC · 58 active public repositories
 
 | Repository | Language | Description | Stars | Forks | Commits |
 | --- | :---: | --- | :---: | :---: | :---: |
-| [**.github**](https://github.com/KathiraveluLab/.github) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | .github repository | ⭐ 1 | 🍴 1 | 🚀 532 |
+| [**.github**](https://github.com/KathiraveluLab/.github) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | .github repository | ⭐ 1 | 🍴 1 | 🚀 533 |
 | [**3-Chess**](https://github.com/KathiraveluLab/3-Chess) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | A 3-player chess game |  |  | 🚀 8 |
 | [**Acer-Swift-Go-16-AI-Bugs**](https://github.com/KathiraveluLab/Acer-Swift-Go-16-AI-Bugs) | ![PowerShell](https://img.shields.io/badge/PowerShell-8A8A8A?style=flat-square&logo=powershell&logoColor=white) | Bugs encountered in Acer Swift Go 16 AI |  |  | 🚀 3 |
 | [**AirportSim**](https://github.com/KathiraveluLab/AirportSim) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | CSCEA365-Assignment-1 |  |  | 🚀 4 |
 | [**Alaskan-Season-of-Code**](https://github.com/KathiraveluLab/Alaskan-Season-of-Code) | — | A repository to hold the project ideas and past and current participants of Alaskan Season of Code |  |  | 🚀 13 |
-| [**Ararat**](https://github.com/KathiraveluLab/Ararat) | ![Mojo](https://img.shields.io/badge/Mojo-FF6700?style=flat-square&logo=mojo&logoColor=white) | DHG Workflow Orchestrator |  | 🍴 11 | 🚀 158 |
+| [**Ararat**](https://github.com/KathiraveluLab/Ararat) | ![Mojo](https://img.shields.io/badge/Mojo-FF6700?style=flat-square&logo=mojo&logoColor=white) | DHG Workflow Orchestrator |  | 🍴 12 | 🚀 158 |
 | [**AWANTA**](https://github.com/KathiraveluLab/AWANTA) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | An SD-WAN framework for telehealth access | ⭐ 4 | 🍴 6 | 🚀 330 |
 | [**BASTION**](https://github.com/KathiraveluLab/BASTION) | — | Binary Analysis and Security Testing via Interactive Open-source Networks | ⭐ 1 | 🍴 2 | 🚀 1 |
 | [**Beehive**](https://github.com/KathiraveluLab/Beehive) | ![TypeScript](https://img.shields.io/badge/TypeScript-2B7489?style=flat-square&logo=typescript&logoColor=white) | A Data Federation Approach to Analyze Behavioral Health and Supplement Healthcare Practice with Community Health Metrics in Alaska | ⭐ 26 | 🍴 71 | 🚀 1463 |
@@ -32,13 +32,13 @@ We build open-source research frameworks in distributed systems, healthcare info
 | [**Diomede**](https://github.com/KathiraveluLab/Diomede) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | Dynamic DICOM Endpoint Routing | ⭐ 17 | 🍴 49 | 🚀 581 |
 | [**Distributed-Computing**](https://github.com/KathiraveluLab/Distributed-Computing) | ![Erlang](https://img.shields.io/badge/Erlang-8A8A8A?style=flat-square&logo=erlang&logoColor=white) | Class resources for the Distributed Computing course |  |  | 🚀 11 |
 | [**Dragonfly**](https://github.com/KathiraveluLab/Dragonfly) | — | Distributed Computing Sample Project |  | 🍴 27 | 🚀 3 |
-| [**DREAMS**](https://github.com/KathiraveluLab/DREAMS) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | Digitization for Recovery: Exploring Arts with Mining for Societal well-being. | ⭐ 12 | 🍴 48 | 🚀 860 |
+| [**DREAMS**](https://github.com/KathiraveluLab/DREAMS) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | Digitization for Recovery: Exploring Arts with Mining for Societal well-being. | ⭐ 12 | 🍴 49 | 🚀 874 |
 | [**dudu**](https://github.com/KathiraveluLab/dudu) | ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=java&logoColor=white) | Distributed Near Duplicate Detection for Big Data |  |  | 🚀 42 |
 | [**DWiM**](https://github.com/KathiraveluLab/DWiM) | ![MATLAB](https://img.shields.io/badge/MATLAB-8A8A8A?style=flat-square&logo=matlab&logoColor=white) | DICOM Workflows in MATLAB | ⭐ 1 | 🍴 6 | 🚀 234 |
 | [**Epicue**](https://github.com/KathiraveluLab/Epicue) | ![Cairo](https://img.shields.io/badge/Cairo-8A8A8A?style=flat-square&logo=cairo&logoColor=white) | Equity, Privacy, and Integrity with Cairo in Untrusted Environments |  |  | 🚀 99 |
 | [**Evora**](https://github.com/KathiraveluLab/Evora) | ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=java&logoColor=white) | Composing network service chains at the edge: A Resilient and adaptive software‐defined approach |  | 🍴 1 | 🚀 92 |
 | [**Explore**](https://github.com/KathiraveluLab/Explore) | ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square&logo=javascript&logoColor=white) | A game inspired by Portugal |  |  | 🚀 3 |
-| [**Faro**](https://github.com/KathiraveluLab/Faro) | ![Go](https://img.shields.io/badge/Go-00ACD7?style=flat-square&logo=go&logoColor=white) | Near-duplicate detection | ⭐ 4 | 🍴 16 | 🚀 103 |
+| [**Faro**](https://github.com/KathiraveluLab/Faro) | ![Go](https://img.shields.io/badge/Go-00ACD7?style=flat-square&logo=go&logoColor=white) | Near-duplicate detection | ⭐ 4 | 🍴 17 | 🚀 103 |
 | [**FIRM**](https://github.com/KathiraveluLab/FIRM) | ![Mojo](https://img.shields.io/badge/Mojo-FF6700?style=flat-square&logo=mojo&logoColor=white) | Find, Invoke, Return, and Manage |  |  | 🚀 17 |
 | [**geo-el**](https://github.com/KathiraveluLab/geo-el) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | This is a geography game written in Elixir |  |  | 🚀 18 |
 | [**GUARDA**](https://github.com/KathiraveluLab/GUARDA) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | Gateway for Uniform Access to Remote Data and Analytics | ⭐ 1 | 🍴 6 | 🚀 19 |
@@ -57,7 +57,7 @@ We build open-source research frameworks in distributed systems, healthcare info
 | [**robin**](https://github.com/KathiraveluLab/robin) | ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square&logo=javascript&logoColor=white) | A NodeJS-based proxy for A/B testing |  | 🍴 1 | 🚀 134 |
 | [**RocK**](https://github.com/KathiraveluLab/RocK) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | Roc-based blocks |  |  | 🚀 4 |
 | [**sanfrancisco**](https://github.com/KathiraveluLab/sanfrancisco) | — | Data Mining Course Project | ⭐ 1 | 🍴 24 | 🚀 3 |
-| [**saudade**](https://github.com/KathiraveluLab/saudade) | — | A game down the memory lane | ⭐ 2 | 🍴 7 | 🚀 1 |
+| [**saudade**](https://github.com/KathiraveluLab/saudade) | — | A game down the memory lane | ⭐ 2 | 🍴 8 | 🚀 1 |
 | [**SD-CPS**](https://github.com/KathiraveluLab/SD-CPS) | ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=java&logoColor=white) | Software-Defined Cyber-Physical Systems |  |  | 🚀 63 |
 | [**SDDS**](https://github.com/KathiraveluLab/SDDS) | ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=java&logoColor=white) | Software-Defined Data Services |  | 🍴 1 | 🚀 24 |
 | [**SENDIM**](https://github.com/KathiraveluLab/SENDIM) | ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=java&logoColor=white) | A Simulation, Emulation, aNd Deployment Integration Middleware for cloud networks. |  |  | 🚀 14 |
@@ -79,7 +79,7 @@ xychart-beta horizontal
     title "Language Distribution by Code Volume (KB)"
     x-axis ["Python (24.5%)", "JavaScript (21.6%)", "Java (18.4%)", "Elixir (7.4%)", "TypeScript (6.8%)", "Jupyter Notebook (4.0%)", "MATLAB (3.0%)", "Erlang (2.6%)", "Mojo (2.4%)", "HTML (2.2%)", "CSS (1.9%)", "Cairo (1.3%)", "Shell (1.2%)", "Go (0.9%)", "Zig (0.5%)", "Roc (0.3%)", "Rust (0.3%)", "Gleam (0.2%)", "PowerShell (0.1%)", "Move (0.1%)", "Batchfile (0.1%)", "Solidity (0.1%)", "Dockerfile (0.1%)", "Pony (0.1%)", "Makefile (0.0%)", "C (0.0%)", "Noir (0.0%)", "Gnuplot (0.0%)", "Clarity (0.0%)", "Leo (0.0%)"]
     y-axis "KB"
-    bar [2764.9, 2443.19, 2073.8, 835.78, 770.75, 446.91, 343.93, 289.93, 275.38, 244.07, 211.09, 151.31, 137.08, 105.4, 58.12, 30.88, 28.25, 18.9, 13.91, 12.89, 8.48, 6.65, 6.56, 6.01, 3.74, 2.58, 2.46, 1.82, 1.53, 0.26]
+    bar [2763.82, 2443.19, 2073.8, 835.78, 770.75, 446.91, 343.93, 289.93, 275.38, 244.07, 211.09, 151.31, 137.08, 105.4, 58.12, 30.88, 28.25, 18.9, 13.91, 12.89, 8.48, 6.65, 6.56, 6.01, 3.74, 2.58, 2.46, 1.82, 1.53, 0.26]
 ```
 <!-- LANG-CHART:END -->
 
@@ -96,7 +96,7 @@ xychart-beta horizontal
 <!-- CONTRIBUTORS:START -->
 <table style="border-collapse: collapse; border: none;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/pradeeban"><img src="https://avatars.githubusercontent.com/u/225631?v=4" width="100px;" alt="pradeeban" style="border-radius: 50%;"/><br /><sub><b>pradeeban</b></sub></a><br /><sub>3341 contributions</sub></td>
+    <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/pradeeban"><img src="https://avatars.githubusercontent.com/u/225631?v=4" width="100px;" alt="pradeeban" style="border-radius: 50%;"/><br /><sub><b>pradeeban</b></sub></a><br /><sub>3346 contributions</sub></td>
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/iprasannamb"><img src="https://avatars.githubusercontent.com/u/187874908?v=4" width="100px;" alt="iprasannamb" style="border-radius: 50%;"/><br /><sub><b>iprasannamb</b></sub></a><br /><sub>224 contributions</sub></td>
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/mdxabu"><img src="https://avatars.githubusercontent.com/u/115330277?v=4" width="100px;" alt="mdxabu" style="border-radius: 50%;"/><br /><sub><b>mdxabu</b></sub></a><br /><sub>175 contributions</sub></td>
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/dakshhhhh16"><img src="https://avatars.githubusercontent.com/u/213169480?v=4" width="100px;" alt="dakshhhhh16" style="border-radius: 50%;"/><br /><sub><b>dakshhhhh16</b></sub></a><br /><sub>173 contributions</sub></td>
@@ -107,7 +107,7 @@ xychart-beta horizontal
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/Sahil-u07"><img src="https://avatars.githubusercontent.com/u/76817449?v=4" width="100px;" alt="Sahil-u07" style="border-radius: 50%;"/><br /><sub><b>Sahil-u07</b></sub></a><br /><sub>131 contributions</sub></td>
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/Pragya-rathal"><img src="https://avatars.githubusercontent.com/u/181625845?v=4" width="100px;" alt="Pragya-rathal" style="border-radius: 50%;"/><br /><sub><b>Pragya-rathal</b></sub></a><br /><sub>107 contributions</sub></td>
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/01bps"><img src="https://avatars.githubusercontent.com/u/129797926?v=4" width="100px;" alt="01bps" style="border-radius: 50%;"/><br /><sub><b>01bps</b></sub></a><br /><sub>100 contributions</sub></td>
-    <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/madhavzanwar"><img src="https://avatars.githubusercontent.com/u/236060002?v=4" width="100px;" alt="madhavzanwar" style="border-radius: 50%;"/><br /><sub><b>madhavzanwar</b></sub></a><br /><sub>94 contributions</sub></td>
+    <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/madhavzanwar"><img src="https://avatars.githubusercontent.com/u/236060002?v=4" width="100px;" alt="madhavzanwar" style="border-radius: 50%;"/><br /><sub><b>madhavzanwar</b></sub></a><br /><sub>96 contributions</sub></td>
   </tr>
   <tr>
     <td align="center" style="border: none; padding: 10px;"><a href="https://github.com/ayusrjn"><img src="https://avatars.githubusercontent.com/u/62194744?v=4" width="100px;" alt="ayusrjn" style="border-radius: 50%;"/><br /><sub><b>ayusrjn</b></sub></a><br /><sub>80 contributions</sub></td>
