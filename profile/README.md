@@ -2,7 +2,7 @@
 
 We are part of the Alaska open-source ecosystem.
 
-We build open-source research frameworks in distributed systems, healthcare informatics, and cloud computing.
+We build open-source research frameworks in distributed computing, healthcare informatics, polar science, web services middleware, and cloud computing.
 
 ## 🔬 Projects
 
