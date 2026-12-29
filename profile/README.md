@@ -7,11 +7,11 @@ We build open-source research frameworks in distributed computing, healthcare in
 ## 🔬 Projects
 
 <!-- REPO-LIST:START -->
-> Last updated: 2026-12-29 20:09 UTC · 59 active public repositories
+> Last updated: 2026-12-29 21:02 UTC · 59 active public repositories
 
 | Repository | Language | Description | Stars | Forks | Commits |
 | --- | :---: | --- | :---: | :---: | :---: |
-| [**.github**](https://github.com/KathiraveluLab/.github) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | .github repository | ⭐ 1 | 🍴 1 | 🚀 538 |
+| [**.github**](https://github.com/KathiraveluLab/.github) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | .github repository | ⭐ 1 | 🍴 1 | 🚀 540 |
 | [**3-Chess**](https://github.com/KathiraveluLab/3-Chess) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | A 3-player chess game |  |  | 🚀 8 |
 | [**Acer-Swift-Go-16-AI-Bugs**](https://github.com/KathiraveluLab/Acer-Swift-Go-16-AI-Bugs) | ![PowerShell](https://img.shields.io/badge/PowerShell-8A8A8A?style=flat-square&logo=powershell&logoColor=white) | Bugs encountered in Acer Swift Go 16 AI |  |  | 🚀 3 |
 | [**AirportSim**](https://github.com/KathiraveluLab/AirportSim) | ![Elixir](https://img.shields.io/badge/Elixir-6E4A7E?style=flat-square&logo=elixir&logoColor=white) | CSCEA365-Assignment-1 |  |  | 🚀 4 |
@@ -78,9 +78,9 @@ We build open-source research frameworks in distributed computing, healthcare in
 ```mermaid
 xychart-beta horizontal
     title "Language Distribution by Code Volume (KB)"
-    x-axis ["Python (24.7%)", "JavaScript (20.9%)", "Java (17.6%)", "Elixir (8.1%)", "TypeScript (6.5%)", "Jupyter Notebook (3.8%)", "Erlang (3.2%)", "MATLAB (2.9%)", "Mojo (2.5%)", "HTML (2.2%)", "CSS (1.9%)", "Go (1.5%)", "Cairo (1.3%)", "Shell (1.3%)", "Zig (0.5%)", "Roc (0.3%)", "Rust (0.2%)", "Gleam (0.2%)", "PowerShell (0.1%)", "Move (0.1%)", "Batchfile (0.1%)", "Dockerfile (0.1%)", "Solidity (0.1%)", "Pony (0.1%)", "Makefile (0.0%)", "C (0.0%)", "Noir (0.0%)", "Gnuplot (0.0%)", "Clarity (0.0%)", "Leo (0.0%)"]
+    x-axis ["Python (24.7%)", "JavaScript (20.8%)", "Java (17.5%)", "Elixir (8.1%)", "TypeScript (6.5%)", "Jupyter Notebook (3.8%)", "Erlang (3.2%)", "MATLAB (2.9%)", "Mojo (2.6%)", "HTML (2.2%)", "CSS (1.9%)", "Go (1.5%)", "Cairo (1.3%)", "Shell (1.2%)", "Zig (0.5%)", "Roc (0.3%)", "Rust (0.2%)", "Gleam (0.2%)", "PowerShell (0.1%)", "Move (0.1%)", "Batchfile (0.1%)", "Dockerfile (0.1%)", "Solidity (0.1%)", "Pony (0.1%)", "Makefile (0.0%)", "C (0.0%)", "Noir (0.0%)", "Gnuplot (0.0%)", "Clarity (0.0%)", "Leo (0.0%)"]
     y-axis "KB"
-    bar [2907.4, 2467.94, 2073.8, 958.71, 770.75, 446.91, 374.9, 343.93, 289.1, 262.94, 220.81, 172.08, 151.31, 147.46, 58.12, 30.88, 28.25, 18.9, 13.91, 12.89, 8.48, 7.81, 6.65, 6.01, 4.24, 2.58, 2.46, 1.82, 1.53, 0.26]
+    bar [2923.0, 2468.13, 2073.8, 958.71, 770.75, 446.91, 374.9, 343.93, 312.26, 263.1, 220.81, 178.89, 151.31, 147.46, 58.12, 30.88, 28.25, 18.9, 13.91, 12.89, 8.48, 7.82, 6.65, 6.01, 4.24, 2.58, 2.46, 1.82, 1.53, 0.26]
 ```
 <!-- LANG-CHART:END -->
 
