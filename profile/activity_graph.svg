@@ -403,8 +403,8 @@
 <text x="1276" y="220" class="month-label" transform="rotate(45, 1276, 220)">Dec</text>
 <rect class="bar" x="1280" y="120" width="3" height="80" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-11: 261 commits</title></rect>
 <rect class="bar" x="1284" y="156" width="3" height="44" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-18: 145 commits</title></rect>
-<rect class="bar" x="1288" y="64" width="3" height="136" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-25: 440 commits</title></rect>
-<rect class="bar" x="1292" y="198" width="3" height="2" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2027-01-01: 1 commits</title></rect>
+<rect class="bar" x="1288" y="56" width="3" height="144" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2026-12-25: 465 commits</title></rect>
+<rect class="bar" x="1292" y="192" width="3" height="8" fill="#40c463" rx="0.5" ry="0.5"><title>Week of 2027-01-01: 27 commits</title></rect>
 <text x="1292" y="240" class="year-label">2027</text>
 <line x1="1292" y1="50" x2="1292" y2="220" stroke="#e1e4e8" stroke-dasharray="2,2" />
 </svg>
